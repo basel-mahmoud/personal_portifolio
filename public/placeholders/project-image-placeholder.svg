@@ -1,0 +1,13 @@
+<svg width="1600" height="1000" viewBox="0 0 1600 1000" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1600" height="1000" fill="#EAE5DD"/>
+  <rect x="80" y="80" width="1440" height="840" stroke="#BEB7AB" stroke-width="2" stroke-dasharray="16 10"/>
+  <rect x="180" y="230" width="1240" height="540" fill="#F6F2EB" stroke="#CFC7BA" stroke-width="2"/>
+  <path d="M330 660L620 420L790 580L980 470L1260 660" stroke="#9A9388" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="490" cy="370" r="55" fill="#C3BCB0"/>
+  <text x="800" y="540" text-anchor="middle" fill="#58544D" font-size="54" font-family="Arial, sans-serif" letter-spacing="6">
+    PROJECT SCREENSHOT PLACEHOLDER
+  </text>
+  <text x="800" y="610" text-anchor="middle" fill="#7B756C" font-size="30" font-family="Arial, sans-serif" letter-spacing="4">
+    REPLACE THIS IMAGE IN lib/projects.ts
+  </text>
+</svg>

@@ -1,0 +1,79 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #f4f1ec;
+  --surface: #f8f6f2;
+  --surface-elevated: #f2eee8;
+  --surface-bright: #fcfaf7;
+  --border: #d6d0c7;
+  --text-primary: #1f1e1d;
+  --text-secondary: #6a665f;
+  --accent: #505f84;
+  --accent-glow: rgba(80, 95, 132, 0.22);
+  --destructive: #b44545;
+  --success: #3f7d4d;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: auto;
+}
+
+html,
+body,
+* {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+*::-webkit-scrollbar {
+  width: 0;
+  height: 0;
+  display: none;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--text-primary);
+  font-family: var(--font-inter), sans-serif;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  letter-spacing: -0.01em;
+  line-height: 1.55;
+}
+
+::selection {
+  background-color: color-mix(in srgb, var(--accent) 24%, transparent);
+  color: var(--text-primary);
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+.word-inner.revealed {
+  transform: translateY(0);
+}
+
+.editorial-shell {
+  background-image: linear-gradient(
+    to bottom,
+    color-mix(in srgb, var(--surface-elevated) 55%, transparent) 0%,
+    transparent 20%
+  );
+}
